@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: cursive;
+}
+
+.navbar-brand{
+    font-size: 2rem;
+    font-weight: 300;
+    color: crimson;
+    background-color: beige;
+    border: none;
+}
+.navbar-brand:hover{
+    color: blue;
+    background-color: #fff;
+}
+
+.nav-link{
+    margin-left: 10px;
+    margin-right: 20px;
+    color: black;
+    text-transform: uppercase;
+}
+.nav-link:hover{
+    color: blueviolet;
+}
+
+.nav-item{
+   margin: auto;
+   gap: 20px;
+}
+
+.search{
+    height: 40px;
+    width: 80%;
+    border-radius: 60px;
+    outline: none;
+    border: 2px solid blue;
+}
+.btn0{
+    height: 40px;
+    width: 40%;
+    outline: none;
+    border: none;
+    background-color: rgb(216, 80, 31);
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+}
+
+.main{
+    background: url(bkfd.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+
+}
+
+.main h1{
+    font-size: 3rem;
+    font-weight: 200;
+    display: flex;
+    color:rgb(157, 241, 72);
+    flex-direction: column;
+    margin-top: 100px;
+}
+ .btn1{
+    height: 45px;
+     width: 20%;
+     border: none;
+     outline: none;
+     font-weight: 700;
+     background-color: crimson;
+     color:white;
+     border-radius: 60px;
+}
+
+.new{
+    margin-left: 100px;
+    align-items: center;
+}
+
+.product h1{
+      font-weight: 600;
+}
+
+.main img{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btn1:hover{
+    color: black;
+    background-color: aquamarine;
+    transition: 0.5s ease-in-out;
+}
+
+.card:hover{
+    box-shadow: initial;
+}
+
+.apple{
+ background: url(apple.png) no-repeat;
+ background-size: cover;
+ height: 80vh;
+ width: 100%;
+}
+
+.news{
+   color: white;
+   background-color: black;
+}
+
+.btn2{
+   
+    margin-left: 20px;
+    border: none;
+    font-weight: bold;
+
+}
+
+.news input{
+    height: 45px;
+    width: 55%;
+}
